@@ -1,3 +1,4 @@
+/*
 #include<iostream>
 #include<string>
 
@@ -120,3 +121,6 @@ void main() {
 	MathInterface* operation = new MathOperation();
 	cout << endl << operation->adunare(1, 2);
 }
+
+
+*/
