@@ -52,6 +52,7 @@
     </ClCompile>
     <ClCompile Include="ActivitateAcasa04.cpp" />
     <ClCompile Include="ActivitateAcasa05cpp.cpp" />
+    <ClCompile Include="ActivitateAcasa06.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
