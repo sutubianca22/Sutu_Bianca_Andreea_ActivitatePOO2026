@@ -1,3 +1,5 @@
+/*
+
 #define _CRT_SECURE_NO_WARNINGS
 #include<iostream>
 
@@ -124,3 +126,6 @@ void afisareCasa(Casa c) {
 		", numarul " << c.nr << " are proprietar pe "
 		<< c.proprietar << "!";
 }
+
+
+*/
