@@ -56,6 +56,7 @@
     <ClCompile Include="ActivitateAcasa05cpp.cpp" />
     <ClCompile Include="ActivitateAcasa06.cpp" />
     <ClCompile Include="ActivitateAcasa07.cpp" />
+    <ClCompile Include="ClaseAbstracte.cpp" />
     <ClCompile Include="ExercitiiGetteri.cpp" />
     <ClCompile Include="ExercitiiSetteri.cpp" />
   </ItemGroup>
