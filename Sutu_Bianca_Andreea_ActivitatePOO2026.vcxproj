@@ -59,6 +59,7 @@
     <ClCompile Include="ClaseAbstracte.cpp" />
     <ClCompile Include="ExercitiiGetteri.cpp" />
     <ClCompile Include="ExercitiiSetteri.cpp" />
+    <ClCompile Include="Problema1.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
